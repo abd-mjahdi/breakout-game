@@ -13,7 +13,7 @@ class GamePanel extends JPanel implements KeyListener {
     public GamePanel() {
         setFocusable(true);
         addKeyListener(this);
-        Timer timer = new Timer(16, e -> {
+        Timer timer = new Timer(8, e -> {
             bar.checkBorderCollision(getWidth());
             if(leftPressed){
                 bar.moveLeft();

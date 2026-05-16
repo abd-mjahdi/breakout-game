@@ -46,7 +46,11 @@ public class Ball {
     }
 
     public void checkBarCollision(Bar bar){
-        if(yPosition+radius*2>=bar.getyPosition()){
+        if (
+                yPosition + radius * 2 >= bar.getyPosition() &&
+                xPosition + radius * 2 >= bar.getxPosition() &&
+                xPosition <= bar.getxPosition() + bar.getWidth()
+        ) {
             invertVertical();
         }
     }
