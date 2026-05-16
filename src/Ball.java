@@ -34,6 +34,7 @@ public class Ball {
     }
 
     public void checkTileCollision(List<Tile> activeComponents){}
+
     public void checkBorderCollision(int width, int height){
         if(xPosition<=0 || xPosition>=width-radius*2){
             invertHorizontal();
@@ -44,10 +45,10 @@ public class Ball {
 
     }
 
-    public void updateBallPos(int panelWidth, int panelHeight){
-        //checkTileCollision();
-        checkBorderCollision(panelWidth, panelHeight);
-        move();
+    public void checkBarCollision(Bar bar){
+        if(yPosition+radius*2>=bar.getyPosition()){
+            invertVertical();
+        }
     }
 
     public int getVy() {
