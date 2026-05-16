@@ -25,6 +25,8 @@ public class Bar {
         }
     }
 
+
+
     public void moveLeft(){
         xPosition-=xPaddle;
     }
